@@ -130,7 +130,29 @@ npm run dev
 - **Swagger Docs**: `http://localhost:8000/docs`
 
 ---
+🌍 Live Application
 
+Component
+
+Link
+
+🌐 Frontend Application
+
+https://codea7-frontend-fiov2odoh-tech-jayam.vercel.app/
+
+⚙️ Backend API
+
+https://codea7.onrender.com
+
+📘 Swagger API Documentation
+
+https://codea7.onrender.com/docs
+
+💻 GitHub Repository
+
+https://github.com/prakashjayavel100/Codea7
+
+🎥 Project Demo Video   https://drive.google.com/drive/folders/1jnB4hUc3BiWwL3_xtxAb-eVbY_uUHbyI?usp=drive_link
 ## Running Backend Tests
 
 ```powershell
